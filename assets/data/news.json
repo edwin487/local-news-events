@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "title": "Local Market Opens New Wing",
+    "summary": "The downtown market has expanded with a new fresh produce section.",
+    "date": "2023-10-01",
+    "source": "City Gazette"
+  },
+  {
+    "id": "2",
+    "title": "Community Park Renovation Complete",
+    "summary": "The park now features new playground equipment and walking paths.",
+    "date": "2023-10-02",
+    "source": "Local News"
+  },
+  {
+    "id": "3",
+    "title": "High School Wins State Championship",
+    "summary": "The local high school football team secured victory in the state finals.",
+    "date": "2023-10-03",
+    "source": "Sports Weekly"
+  },
+  {
+    "id": "4",
+    "title": "New Library Hours Announced",
+    "summary": "The public library will extend hours on weekends starting next month.",
+    "date": "2023-10-04",
+    "source": "Community Bulletin"
+  },
+  {
+    "id": "5",
+    "title": "Traffic Improvements on Main Street",
+    "summary": "New traffic signals and pedestrian crossings installed for safety.",
+    "date": "2023-10-05",
+    "source": "City Gazette"
+  }
+]

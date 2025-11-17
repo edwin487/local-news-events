@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "Farmers Market",
+    "description": "Weekly farmers market with local produce and crafts.",
+    "date": "2023-10-07",
+    "time": "9:00 AM - 3:00 PM",
+    "location": "Downtown Square"
+  },
+  {
+    "id": "2",
+    "title": "Community Yoga Class",
+    "description": "Free outdoor yoga session for all levels.",
+    "date": "2023-10-08",
+    "time": "7:00 AM - 8:00 AM",
+    "location": "City Park"
+  },
+  {
+    "id": "3",
+    "title": "Local Art Exhibition",
+    "description": "Showcase of local artists' work at the community center.",
+    "date": "2023-10-10",
+    "time": "10:00 AM - 6:00 PM",
+    "location": "Community Center"
+  },
+  {
+    "id": "4",
+    "title": "Book Reading and Signing",
+    "description": "Local author discusses their new novel.",
+    "date": "2023-10-12",
+    "time": "6:00 PM - 8:00 PM",
+    "location": "Public Library"
+  },
+  {
+    "id": "5",
+    "title": "Neighborhood Cleanup",
+    "description": "Volunteer event to clean up the local park and streets.",
+    "date": "2023-10-15",
+    "time": "8:00 AM - 12:00 PM",
+    "location": "Various Locations"
+  }
+]
